@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.JiudiankefangDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.JiudiankefangEntity" id="jiudiankefangMap">
+        <result property="jiudianmingcheng" column="jiudianmingcheng"/>
+        <result property="jiudianleixing" column="jiudianleixing"/>
+        <result property="jiudianxingji" column="jiudianxingji"/>
+        <result property="kefangleixing" column="kefangleixing"/>
+        <result property="kefangshuliang" column="kefangshuliang"/>
+        <result property="jiage" column="jiage"/>
+        <result property="lianxidianhua" column="lianxidianhua"/>
+        <result property="kefangsheshi" column="kefangsheshi"/>
+        <result property="jiudiantupian" column="jiudiantupian"/>
+        <result property="clicktime" column="clicktime"/>
+        <result property="clicknum" column="clicknum"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="totalscore" column="totalscore"/>
+        <result property="storeupnum" column="storeupnum"/>
+        <result property="longitude" column="longitude"/>
+        <result property="latitude" column="latitude"/>
+        <result property="fulladdress" column="fulladdress"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.JiudiankefangVO" >
+		SELECT * FROM jiudiankefang  jiudiankefang         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.JiudiankefangVO" >
+		SELECT  jiudiankefang.* FROM jiudiankefang  jiudiankefang 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.JiudiankefangView" >
+
+		SELECT  jiudiankefang.* FROM jiudiankefang  jiudiankefang 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.JiudiankefangView" >
+		SELECT * FROM jiudiankefang  jiudiankefang <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

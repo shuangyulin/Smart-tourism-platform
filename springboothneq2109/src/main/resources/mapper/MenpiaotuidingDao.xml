@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.MenpiaotuidingDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.MenpiaotuidingEntity" id="menpiaotuidingMap">
+        <result property="dingdanbianhao" column="dingdanbianhao"/>
+        <result property="jingdianmingcheng" column="jingdianmingcheng"/>
+        <result property="jingdianleixing" column="jingdianleixing"/>
+        <result property="jingdiantupian" column="jingdiantupian"/>
+        <result property="piaojia" column="piaojia"/>
+        <result property="yupiao" column="yupiao"/>
+        <result property="zongjia" column="zongjia"/>
+        <result property="quxiaoshijian" column="quxiaoshijian"/>
+        <result property="quxiaoyuanyin" column="quxiaoyuanyin"/>
+        <result property="yonghuzhanghao" column="yonghuzhanghao"/>
+        <result property="yonghuxingming" column="yonghuxingming"/>
+        <result property="shouji" column="shouji"/>
+        <result property="crossuserid" column="crossuserid"/>
+        <result property="crossrefid" column="crossrefid"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.MenpiaotuidingVO" >
+		SELECT * FROM menpiaotuiding  menpiaotuiding         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.MenpiaotuidingVO" >
+		SELECT  menpiaotuiding.* FROM menpiaotuiding  menpiaotuiding 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.MenpiaotuidingView" >
+
+		SELECT  menpiaotuiding.* FROM menpiaotuiding  menpiaotuiding 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.MenpiaotuidingView" >
+		SELECT * FROM menpiaotuiding  menpiaotuiding <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

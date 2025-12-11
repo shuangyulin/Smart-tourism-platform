@@ -1,0 +1,492 @@
+{
+	"pages": [ {
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "首页"
+		}
+	},{
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "登录"
+		}
+	}, {
+		"path": "pages/register/register",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "注册"
+		}
+	}, {
+		"path": "pages/forget/forget",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "忘记密码"
+		}
+	}, {
+		"path": "pages/center/center",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/user-info/user-info",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户信息"
+		}
+	}
+	,{
+		"path": "pages/yonghu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/yonghu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianleixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianleixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianleixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/menpiaoyuding/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/menpiaoyuding/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/menpiaoyuding/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/menpiaotuiding/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/menpiaotuiding/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/menpiaotuiding/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishileixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/meishileixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishileixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/meishixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishiyuding/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/meishiyuding/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishiyuding/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishituiding/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/meishituiding/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/meishituiding/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudianleixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jiudianleixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudianleixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudiankefang/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jiudiankefang/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudiankefang/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudianyuding/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jiudianyuding/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudianyuding/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudiantuiding/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jiudiantuiding/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jiudiantuiding/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/lvyouluxian/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/lvyouluxian/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/lvyouluxian/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/storeup/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/storeup/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/storeup/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/sensitivewords/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/sensitivewords/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/sensitivewords/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussjingdianxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussjingdianxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussjingdianxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussmeishixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussmeishixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussmeishixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussjiudiankefang/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussjiudiankefang/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussjiudiankefang/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discusslvyouluxian/list",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discusslvyouluxian/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discusslvyouluxian/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	, {
+		"path": "pages/pay-confirm/pay-confirm",
+		"style": {
+			"navigationBarTitleText": "确认支付"
+		}
+	}
+    ,{
+        "path": "common/linkOthers/linkOthers",
+        "style": {
+			"navigationBarBackgroundColor": "#23BAF7",
+			"navigationBarTextStyle": "white"
+        }
+    }
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "基于Android的智慧旅游平台设计与实现",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#727272",
+		"selectedColor": "#23BAF7",
+		"borderStyle": "white",
+		"backgroundColor": "#FFFFFF",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "首页"
+			}
+			
+
+
+
+
+
+
+			,{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "我的"
+			}
+		]
+	}
+}
